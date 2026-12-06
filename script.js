@@ -16,28 +16,28 @@ navigation.addEventListener("click", (event) => {
 
 const looks = [
   {
-    image: "./assets/look-suit-rose.svg",
+    image: "./assets/look-suit-ivory.webp",
     category: "01 · FESTIVE",
-    title: "Rose embroidered suit",
-    description: "A soft rose palette with antique-gold embroidery, imagined for a festive gathering.",
+    title: "Light embroidered suit",
+    description: "A light-toned embroidered suit for a graceful festive look.",
   },
   {
-    image: "./assets/look-lehenga-wedding.svg",
+    image: "./assets/look-lehenga-bridal.webp",
     category: "02 · WEDDING",
-    title: "Crimson bridal lehenga",
-    description: "A classic bridal silhouette with a rich crimson skirt, heirloom-inspired trim and a flowing veil.",
+    title: "Bridal lehenga",
+    description: "A traditional bridal silhouette with rich detailing for a special celebration.",
   },
   {
-    image: "./assets/look-anarkali.svg",
+    image: "./assets/look-suit-rust.webp",
     category: "03 · CELEBRATION",
-    title: "Emerald Anarkali",
-    description: "An elegant emerald Anarkali with floral threadwork and a light dupatta.",
+    title: "Rust occasion suit",
+    description: "A warm rust-toned suit with detailed accents for an occasion or gathering.",
   },
   {
-    image: "./assets/look-custom-ivory.svg",
-    category: "04 · MADE TO ORDER",
-    title: "Ivory custom suit",
-    description: "An ivory suit concept with plum accents—bring us your own colour and design inspiration.",
+    image: "./assets/look-lehenga-pink.webp",
+    category: "04 · WEDDING",
+    title: "Pink embroidered lehenga",
+    description: "A bright pink lehenga with all-over embroidery for a wedding or festive event.",
   },
 ];
 
@@ -52,7 +52,7 @@ function showLook(index) {
   activeLook = (index + looks.length) % looks.length;
   const look = looks[activeLook];
   dialogImage.src = look.image;
-  dialogImage.alt = `${look.title} illustration`;
+  dialogImage.alt = `${look.title} inspiration photograph`;
   dialogCategory.textContent = look.category;
   dialogTitle.textContent = look.title;
   dialogDescription.textContent = look.description;
