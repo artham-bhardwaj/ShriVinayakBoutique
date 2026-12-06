@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" role="img" aria-labelledby="title desc">
+  <title id="title">Ivory and plum custom suit illustration</title>
+  <desc id="desc">Original illustration of an ivory custom suit with plum details, gold embroidery and a draped dupatta.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#e8ddd0"/>
+      <stop offset="1" stop-color="#c7b5a8"/>
+    </linearGradient>
+    <linearGradient id="fabric" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f1e4d1"/>
+      <stop offset=".55" stop-color="#fff5e3"/>
+      <stop offset="1" stop-color="#dcc5ad"/>
+    </linearGradient>
+    <linearGradient id="dupatta" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#743953" stop-opacity=".93"/>
+      <stop offset="1" stop-color="#ad6172" stop-opacity=".78"/>
+    </linearGradient>
+    <pattern id="thread" width="52" height="58" patternUnits="userSpaceOnUse">
+      <path d="M26 9c-4 7-11 12-11 20a11 11 0 0 0 22 0c0-8-7-13-11-20Z" fill="none" stroke="#b38b51" stroke-width="2"/>
+      <circle cx="26" cy="29" r="3" fill="#b38b51"/>
+      <path d="M6 48q8-13 16 0-8 13-16 0Zm30 0q8-13 16 0-8 13-16 0Z" fill="none" stroke="#8a455c" stroke-width="1.6"/>
+    </pattern>
+    <pattern id="border" width="26" height="20" patternUnits="userSpaceOnUse">
+      <path d="M0 10 13 2l13 8-13 8Z" fill="none" stroke="#a98248" stroke-width="1.5"/>
+      <circle cx="13" cy="10" r="2.5" fill="#8a455c"/>
+    </pattern>
+  </defs>
+  <rect width="720" height="900" fill="url(#bg)"/>
+  <path d="M44 48h632v804H44z" fill="#fff" opacity=".09"/>
+  <path d="M66 70h588v760H66z" fill="none" stroke="#fff8e9" stroke-opacity=".72" stroke-width="2"/>
+  <path d="M85 92h550M85 808h550" stroke="#fff8e9" stroke-opacity=".6"/>
+  <circle cx="548" cy="165" r="95" fill="#fff5e5" opacity=".24"/>
+  <path d="M297 190c-4-54 19-90 62-90 40 0 64 34 60 89-20 27-100 28-122 1Z" fill="#35252c"/>
+  <ellipse cx="359" cy="173" rx="41" ry="52" fill="#d9a584"/>
+  <path d="M321 158c5-48 26-78 62-78 35 0 56 33 53 82-18-17-31-38-34-59-17 24-43 42-81 47Z" fill="#35252c"/>
+  <path d="M345 214h29v45h-29z" fill="#cd9978"/>
+  <path d="M306 249c16-21 34-30 53-30s37 9 54 30l44 100-31 38-13 220-54 36-54-36-13-220-31-38Z" fill="url(#fabric)" stroke="#b69a79" stroke-width="3"/>
+  <path d="M306 250c-32 2-48 25-59 60l-47 155c-8 25 2 41 20 47 17 6 32-5 41-28l65-158m148-76c32 2 48 25 59 60l47 155c8 25-2 41-20 47-17 6-32-5-41-28l-65-158" fill="url(#fabric)" stroke="#b69a79" stroke-width="3" stroke-linecap="round"/>
+  <path d="m336 244 23 39 24-39m-47 5 23 64 25-64" fill="none" stroke="#9a6b55" stroke-width="3"/>
+  <path d="M292 284h134v304H292z" fill="url(#thread)" opacity=".9"/>
+  <path d="M289 572h140v37H289z" fill="url(#border)"/>
+  <path d="M315 611h43v170h-43zm57 0h45v170h-45z" fill="#f0e2d0" stroke="#bea889" stroke-width="3"/>
+  <path d="M310 778h54v20h-54zm57 0h56v20h-56z" fill="#4a3039"/>
+  <path d="M260 275c-44 22-66 66-70 139-3 63 15 111 47 150 34-40 50-91 51-149 1-65-8-112-28-140Z" fill="url(#dupatta)" stroke="#dfc18d" stroke-width="3"/>
+  <path d="M194 547q23 15 48 1l-7 22q-18 14-37 0Zm-5-132q24 16 48 2m239-188q39 20 65 63" fill="none" stroke="#efd49c" stroke-width="3"/>
+  <circle cx="347" cy="176" r="3" fill="#3c292c"/><circle cx="371" cy="176" r="3" fill="#3c292c"/>
+  <path d="M347 195q12 8 24 0" fill="none" stroke="#9d665b" stroke-width="2" stroke-linecap="round"/>
+  <path d="M328 194q31 18 62 0M345 239q14 15 28 0" fill="none" stroke="#b28b55" stroke-width="2"/>
+  <g fill="#fff8e5">
+    <path d="M139 209q7-25 14 0 25 7 0 14-7 25-14 0-25-7 0-14Zm434 439q7-25 14 0 25 7 0 14-7 25-14 0-25-7 0-14Z"/>
+    <circle cx="565" cy="301" r="4"/><circle cx="151" cy="381" r="3"/>
+  </g>
+  <text x="360" y="834" text-anchor="middle" fill="#654452" font-family="Georgia,serif" font-size="19" letter-spacing="5">CUSTOM · MADE FOR YOU</text>
+</svg>

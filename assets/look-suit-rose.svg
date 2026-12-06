@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" role="img" aria-labelledby="title desc">
+  <title id="title">Rose and antique-gold embroidered suit illustration</title>
+  <desc id="desc">Original fashion illustration of a rose-pink straight suit with gold embroidery and a sheer dupatta.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ead5cc"/>
+      <stop offset="1" stop-color="#c88f91"/>
+    </linearGradient>
+    <linearGradient id="cloth" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#bd536d"/>
+      <stop offset=".48" stop-color="#e28c96"/>
+      <stop offset="1" stop-color="#a43e5d"/>
+    </linearGradient>
+    <linearGradient id="dupatta" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ffe4cf" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#f8c3c0" stop-opacity=".48"/>
+    </linearGradient>
+    <pattern id="motif" width="50" height="58" patternUnits="userSpaceOnUse">
+      <path d="M25 8c-5 8-11 13-11 20a11 11 0 0 0 22 0C36 21 30 16 25 8Z" fill="none" stroke="#f1d39a" stroke-width="2"/>
+      <circle cx="25" cy="27" r="3" fill="#f1d39a"/>
+      <path d="M8 46q6-8 12 0-6 8-12 0Zm26 0q6-8 12 0-6 8-12 0Z" fill="none" stroke="#f1d39a" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="border" width="24" height="18" patternUnits="userSpaceOnUse">
+      <path d="M0 9 12 2l12 7-12 7Z" fill="none" stroke="#f3d9a8" stroke-width="1.5"/>
+      <circle cx="12" cy="9" r="2" fill="#f3d9a8"/>
+    </pattern>
+  </defs>
+  <rect width="720" height="900" fill="url(#bg)"/>
+  <path d="M0 0h720v900H0z" fill="#fff" opacity=".08"/>
+  <circle cx="570" cy="150" r="118" fill="#f5e4d3" opacity=".28"/>
+  <path d="M52 72h616v756H52z" fill="none" stroke="#fff4e2" stroke-opacity=".62" stroke-width="2"/>
+  <path d="M75 98h570M75 802h570" stroke="#fff4e2" stroke-opacity=".55"/>
+  <path d="M300 190c-3-54 21-91 62-91s65 37 62 91c-20 27-102 27-124 0Z" fill="#2f2023"/>
+  <ellipse cx="362" cy="174" rx="43" ry="53" fill="#d9a17f"/>
+  <path d="M322 158c5-48 24-75 61-75 33 0 55 31 52 79-19-18-28-39-29-58-15 24-42 38-84 43Z" fill="#2c1f24"/>
+  <path d="M348 215h29v45h-29z" fill="#cf9878"/>
+  <path d="M313 245c15-19 31-27 49-27 17 0 35 8 50 27l43 94-30 43-13 251-50 30-51-30-13-251-30-43Z" fill="url(#cloth)" stroke="#783449" stroke-width="3"/>
+  <path d="M313 245c-35 2-51 26-61 62l-52 168c-8 25 4 41 23 48 18 7 34-4 43-29l74-166m134-83c35 2 51 26 61 62l52 168c8 25-4 41-23 48-18 7-34-4-43-29l-74-166" fill="url(#cloth)" stroke="#783449" stroke-width="3" stroke-linecap="round"/>
+  <path d="m337 242 25 38 26-38m-50 0 24 61 26-61" fill="none" stroke="#f1d39a" stroke-width="3"/>
+  <path d="M298 290h128v292H298z" fill="url(#motif)" opacity=".93"/>
+  <path d="M297 566h132v35H297z" fill="url(#border)"/>
+  <path d="M313 600h50v182h-50zm65 0h51v182h-51z" fill="#e2b0a4" stroke="#a9546b" stroke-width="3"/>
+  <path d="M309 778h57v22h-57zm65 0h59v22h-59z" fill="#39262b"/>
+  <path d="M260 275c-47 24-72 72-77 142-5 64 14 114 47 153 38-41 56-94 56-153 0-66-8-111-26-142Z" fill="url(#dupatta)" stroke="#f1d39a" stroke-width="3"/>
+  <path d="M203 558q26 16 51 1l-9 23q-19 15-38-1Zm174-355c12 20 24 20 36 0" fill="none" stroke="#f1d39a" stroke-width="3"/>
+  <circle cx="350" cy="190" r="3" fill="#3c2729"/><circle cx="374" cy="190" r="3" fill="#3c2729"/>
+  <path d="M350 207q12 8 24 0" fill="none" stroke="#9e5e55" stroke-width="2" stroke-linecap="round"/>
+  <path d="M320 199q42 20 84 0M341 239q21 30 42 0" fill="none" stroke="#f0d195" stroke-width="2"/>
+  <g fill="#f5e6d2" opacity=".88">
+    <path d="M125 203q8-30 16 0 30 8 0 16-8 30-16 0-30-8 0-16Zm444 476q7-25 14 0 25 7 0 14-7 25-14 0-25-7 0-14Z"/>
+    <circle cx="155" cy="276" r="4"/><circle cx="548" cy="256" r="4"/><circle cx="584" cy="327" r="3"/>
+  </g>
+  <text x="360" y="860" text-anchor="middle" fill="#5d3540" font-family="Georgia,serif" font-size="19" letter-spacing="5">ROSE · EMBROIDERED SUIT</text>
+</svg>
